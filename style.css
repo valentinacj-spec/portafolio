@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body {
+    background-color: rgb(111, 174, 216);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+/* Contenedor de la página */
+.contenedor {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 30px ;
+padding: 20px;
+}
+
+/* Tarjeta de presentación */
+.tarjeta{
+background-color: 
+rgb(255, 255, 255);
+width: 250px;
+border-radius: 40px;
+display: flex;
+flex-direction: column;
+padding: 20px;
+justify-content: space-around;
+gap: 15px;
+}
+ 
+img{
+width: 150px;
+align-self: center;
+border-radius: 76px;
+    }
+
+    h1{
+font-size: 20px;
+text-align: center;
+color: aquamarine;
+    }
+
+    p{
+        font-size: 14px;
+        text-align: justify;
+        color: black;
+        line-height: 1.5;
+    }
+
+    a{
+        color: #3a76a7;
+        text-align: right;
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+    a:hover{
+        color: rgb(33, 63, 129);
+    }
+    
+    /* Boton "Ver más" */
+    .btn-ver-mas{
+        display: inline-block;
+        padding: 15px 35px;
+
+        background: linear-gradient(135deg, #5a58ce #000 );
+        color: #1d3b74;
+
+        text-decoration: none;
+
+        border-radius: 30px;
+        font-weight: bold;
+        font-size: 16px;
+        text-align: center;
+        transition: all 0.3s ease;
+
+        box-shadow: 0 4px 15px rgbrgb(89, 131, 167);
+    }
+
+    .btn-ver-mas:hover {
+transform: translateY(-3px);
+box-shadow: 0 8px 25px rgba(rgb(18, 1, 82));
+background: linear-gradient(135deg, #0a1f46 #62a1e9);
+    }
